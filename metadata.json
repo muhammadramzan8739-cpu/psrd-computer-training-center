@@ -1,0 +1,6 @@
+{
+  "name": "PSRD Computer Training Center Lahore",
+  "description": "Offline student admission, monthly fee management, and reporting system for PSRD Computer Training Center Lahore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
